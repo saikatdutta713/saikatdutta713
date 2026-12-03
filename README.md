@@ -38,6 +38,7 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saikatdutta713&show_icons=true&theme=tokyonight&hide_border=true" alt="Saikat's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saikatdutta713&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://img.shields.io/github/followers/saikatdutta713?label=Followers&style=for-the-badge&color=1f6feb" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/saikatdutta713?affiliations=OWNER&style=for-the-badge&color=1f6feb" alt="Total Stars" />
+  <img src="https://img.shields.io/badge/Repositories-30+-1f6feb?style=for-the-badge&logo=github" alt="Repositories" />
 </p>
